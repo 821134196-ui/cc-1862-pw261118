@@ -1,0 +1,6 @@
+# stream_B.csv — channel B readings (timestamp,amount), strictly increasing
+# B is silent until 11, then yields 11 — earlier than A's pending 12,14
+11,3
+13,4
+20,40
+45,60

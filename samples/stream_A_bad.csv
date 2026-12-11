@@ -1,0 +1,5 @@
+# violates the per-channel contract on purpose (rejected by the merger)
+10,1
+12,2
+11,99
+12,77

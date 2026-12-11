@@ -1,0 +1,7 @@
+# stream_A.csv — channel A readings (timestamp,amount), strictly increasing
+# starts with a burst; B is silent for the first few ticks
+10,1
+12,2
+14,3
+20,30
+35,52
